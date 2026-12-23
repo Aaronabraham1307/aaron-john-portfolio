@@ -9,6 +9,22 @@
     />
     <meta name="theme-color" content="#07121d" />
     <title>Aaron john .A - Software Development & AI/ML</title>
+    <link rel="canonical" href="https://aaron-john-portfolio.vercel.app/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Aaron john .A" />
+    <meta property="og:url" content="https://aaron-john-portfolio.vercel.app/" />
+    <meta property="og:title" content="Aaron john .A - Software Development &amp; AI/ML" />
+    <meta property="og:description" content="Aaron john .A - Computer Science undergraduate, software developer, and machine learning intern." />
+    <meta property="og:image" content="https://aaron-john-portfolio.vercel.app/public/assets/social/og-card.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Portfolio preview card for Aaron john .A with the headline Human thinking. Useful software. and a portrait." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Aaron john .A - Software Development &amp; AI/ML" />
+    <meta name="twitter:description" content="Aaron john .A - Computer Science undergraduate, software developer, and machine learning intern." />
+    <meta name="twitter:image" content="https://aaron-john-portfolio.vercel.app/public/assets/social/og-card.png" />
+    <meta name="twitter:image:alt" content="Portfolio preview card for Aaron john .A with the headline Human thinking. Useful software. and a portrait." />
     <link rel="icon" type="image/png" href="/public/favicon-aja.png" />
     <link rel="apple-touch-icon" href="/public/apple-touch-icon.png" />
     <link rel="manifest" href="/public/site.webmanifest" />
@@ -16,8 +32,9 @@
 <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
+    <a class="skip-link" href="#top">Skip to main content</a>
     <div class="portfolio-loader" role="status" aria-label="Loading Aaron john .A portfolio">
-      <img src="/public/assets/branding/aja-logo.png" alt="AJA Apartment OS logo" />
+      <img src="/public/assets/branding/aja-logo.png" alt="" width="355" height="352" />
     </div>
     <div class="atmosphere" aria-hidden="true">
       <span class="orb orb-one"></span>
@@ -28,7 +45,7 @@
 
     <header class="site-header">
       <a class="brand" href="#top" aria-label="Aaron john .A home">
-        <span class="brand-mark"><img src="/public/assets/branding/aja-logo.png" alt="AJA Apartment OS logo" /></span>
+        <span class="brand-mark"><img src="/public/assets/branding/aja-logo.png" alt="" width="355" height="352" /></span>
         <span class="brand-name">Aaron john .A</span>
       </a>
       <nav class="desktop-nav" aria-label="Primary navigation">
@@ -49,7 +66,7 @@
       <a href="#contact">Let’s connect</a>
     </div>
 
-    <main id="top">
+    <main id="top" tabindex="-1">
       <section class="hero shell section-pad">
         <div class="hero-copy reveal">
           <div class="eyebrow availability"><i></i> Open to meaningful opportunities</div>
@@ -67,7 +84,10 @@
         <div class="hero-visual reveal" data-delay="120">
           <div class="portrait-card liquid-card">
             <div class="portrait-sheen" aria-hidden="true"></div>
-            <img src="/public/assets/profile/aaron-john-a.png" alt="Portrait of Aaron john .A" />
+            <picture>
+              <source type="image/webp" srcset="/public/assets/profile/aaron-john-a-900.webp" />
+              <img src="/public/assets/profile/aaron-john-a.png" alt="Portrait of Aaron john .A" width="1792" height="2400" fetchpriority="high" decoding="async" />
+            </picture>
             <div class="portrait-caption">
               <span>Based in</span>
               <strong>Chennai, India</strong>
@@ -251,7 +271,7 @@
     </main>
 
     <footer class="shell site-footer">
-      <a class="brand" href="#top" aria-label="Aaron john .A home"><span class="brand-mark"><img src="/public/assets/branding/aja-logo.png" alt="AJA Apartment OS logo" /></span><span class="brand-name">Aaron john .A</span></a>
+      <a class="brand" href="#top" aria-label="Aaron john .A home"><span class="brand-mark"><img src="/public/assets/branding/aja-logo.png" alt="" width="355" height="352" loading="lazy" decoding="async" /></span><span class="brand-name">Aaron john .A</span></a>
       <p>Designed with focus and intent.</p>
       <span>© <span id="year"></span></span>
     </footer>
@@ -261,7 +281,7 @@
         <div><span class="modal-eyebrow" id="certificate-issuer"></span><h3 id="certificate-title"></h3></div>
         <button class="close-modal" type="button" aria-label="Close certificate">×</button>
       </div>
-      <img id="certificate-image" src="" alt="" />
+      <img id="certificate-image" alt="" />
       <div class="modal-meta" id="certificate-meta"></div>
     </dialog>
 
